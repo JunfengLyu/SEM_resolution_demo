@@ -27,7 +27,9 @@ The scale is set by:
 Place the input image in the `input/` folder and run `Au_autosplit.m` in MATLAB.
 
 ## Output
-The script exports several PNG figures at 300 dpi to the `output/` folder.
+The script exports several PNG figures at 300 dpi to the `output/` folder. Here's a demo
+
+![Au demo](Au_demo.png)
 
 ## Acknowledgement
 This work was carried out as part of *Modern Physics Laboratory II* in School of Physics, Peking University in the Spring 2026 semester. The SEM data were acquired on April 2, 2026 using a FEI Quanta 200F environmental scanning electron microscope (ESEM) at the [Electron Microscopy Laboratory, Peking University](http://eml.pku.edu.cn/?page=index). The author gratefully acknowledges Prof. Tao Wang for his guidance and support.
